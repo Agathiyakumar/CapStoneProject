@@ -1,0 +1,35 @@
+pipeline {
+    agent any
+
+    tools {
+        maven 'Maven3'
+    }
+
+    stages {
+
+        stage('Checkout') {
+            steps {
+                git(
+                    branch: 'master',
+                    url: 'https://github.com/Agathiyakumar/CapStoneProject.git'
+                )
+            }
+        }
+
+        stage('Build') {
+            steps {
+                dir('Capstone_Project') {
+                    bat 'mvn clean compile'
+                }
+            }
+        }
+
+        stage('Test') {
+            steps {
+                dir('Capstone_Project') {
+                    bat 'mvn test'
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="28" passed="28" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-08T17:10:16 IST" name="Default suite" finished-at="2026-06-08T17:12:40 IST" duration-ms="144624">
+    <groups>
+    </groups>
+    <test started-at="2026-06-08T17:10:16 IST" name="Default test" finished-at="2026-06-08T17:12:40 IST" duration-ms="144624">
+      <class name="Automation_Test.AutomationPage">
+        <test-method is-config="true" signature="beforeTest()[pri:0, instance:Automation_Test.AutomationPage@3fc2959f]" started-at="2026-06-08T17:10:16 IST" name="beforeTest" finished-at="2026-06-08T17:10:23 IST" duration-ms="7613" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method signature="Name()[pri:1, instance:Automation_Test.AutomationPage@3fc2959f]" started-at="2026-06-08T17:10:23 IST" name="Name" finished-at="2026-06-08T17:10:24 IST" duration-ms="385" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Name -->
+        <test-method signature="Email()[pri:2, instance:Automation_Test.AutomationPage@3fc2959f]" started-at="2026-06-08T17:10:24 IST" name="Email" finished-at="2026-06-08T17:10:27 IST" duration-ms="3346" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Email -->
+        <test-method signature="PhoneNo()[pri:3, instance:Automation_Test.AutomationPage@3fc2959f]" started-at="2026-06-08T17:10:27 IST" name="PhoneNo" finished-at="2026-06-08T17:10:29 IST" duration-ms="2229" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- PhoneNo -->
+        <test-method signature="Address()[pri:4, instance:Automation_Test.AutomationPage@3fc2959f]" started-at="2026-06-08T17:10:29 IST" name="Address" finished-at="2026-06-08T17:10:34 IST" duration-ms="4224" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Address -->
+        <test-method signature="Gender()[pri:5, instance:Automation_Test.AutomationPage@3fc2959f]" started-at="2026-06-08T17:10:34 IST" name="Gender" finished-at="2026-06-08T17:10:36 IST" duration-ms="2272" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Gender -->
+        <test-method signature="Days()[pri:6, instance:Automation_Test.AutomationPage@3fc2959f]" started-at="2026-06-08T17:10:36 IST" name="Days" finished-at="2026-06-08T17:10:44 IST" duration-ms="7959" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Days -->
+        <test-method signature="Country()[pri:7, instance:Automation_Test.AutomationPage@3fc2959f]" started-at="2026-06-08T17:10:44 IST" name="Country" finished-at="2026-06-08T17:10:47 IST" duration-ms="3309" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Country -->
+        <test-method signature="Colour()[pri:8, instance:Automation_Test.AutomationPage@3fc2959f]" started-at="2026-06-08T17:10:47 IST" name="Colour" finished-at="2026-06-08T17:10:49 IST" duration-ms="2292" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Colour -->
+        <test-method signature="Animal()[pri:9, instance:Automation_Test.AutomationPage@3fc2959f]" started-at="2026-06-08T17:10:49 IST" name="Animal" finished-at="2026-06-08T17:10:53 IST" duration-ms="3280" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Animal -->
+        <test-method signature="DatePicker1()[pri:10, instance:Automation_Test.AutomationPage@3fc2959f]" started-at="2026-06-08T17:10:53 IST" name="DatePicker1" finished-at="2026-06-08T17:10:59 IST" duration-ms="6374" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DatePicker1 -->
+        <test-method signature="DatePicker2()[pri:11, instance:Automation_Test.AutomationPage@3fc2959f]" started-at="2026-06-08T17:10:59 IST" name="DatePicker2" finished-at="2026-06-08T17:11:08 IST" duration-ms="8727" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DatePicker2 -->
+        <test-method signature="StartDate()[pri:12, instance:Automation_Test.AutomationPage@3fc2959f]" started-at="2026-06-08T17:11:08 IST" name="StartDate" finished-at="2026-06-08T17:11:12 IST" duration-ms="4254" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- StartDate -->
+        <test-method signature="DateSubmit()[pri:13, instance:Automation_Test.AutomationPage@3fc2959f]" started-at="2026-06-08T17:11:12 IST" name="DateSubmit" finished-at="2026-06-08T17:11:14 IST" duration-ms="2155" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DateSubmit -->
+        <test-method signature="ImageUpload()[pri:14, instance:Automation_Test.AutomationPage@3fc2959f]" started-at="2026-06-08T17:11:14 IST" name="ImageUpload" finished-at="2026-06-08T17:11:18 IST" duration-ms="4122" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ImageUpload -->
+        <test-method signature="MultiImageUpload()[pri:15, instance:Automation_Test.AutomationPage@3fc2959f]" started-at="2026-06-08T17:11:18 IST" name="MultiImageUpload" finished-at="2026-06-08T17:11:20 IST" duration-ms="2113" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- MultiImageUpload -->
+        <test-method signature="Dynamic()[pri:16, instance:Automation_Test.AutomationPage@3fc2959f]" started-at="2026-06-08T17:11:20 IST" name="Dynamic" finished-at="2026-06-08T17:11:25 IST" duration-ms="4299" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Dynamic -->
+        <test-method signature="Alert()[pri:17, instance:Automation_Test.AutomationPage@3fc2959f]" started-at="2026-06-08T17:11:25 IST" name="Alert" finished-at="2026-06-08T17:11:33 IST" duration-ms="8538" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Alert -->
+        <test-method signature="Tab()[pri:18, instance:Automation_Test.AutomationPage@3fc2959f]" started-at="2026-06-08T17:11:33 IST" name="Tab" finished-at="2026-06-08T17:11:38 IST" duration-ms="4342" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Tab -->
+        <test-method signature="Hover()[pri:19, instance:Automation_Test.AutomationPage@3fc2959f]" started-at="2026-06-08T17:11:38 IST" name="Hover" finished-at="2026-06-08T17:11:40 IST" duration-ms="2215" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Hover -->
+        <test-method signature="DoubleClick()[pri:20, instance:Automation_Test.AutomationPage@3fc2959f]" started-at="2026-06-08T17:11:40 IST" name="DoubleClick" finished-at="2026-06-08T17:11:42 IST" duration-ms="2191" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DoubleClick -->
+        <test-method signature="DragnDrop()[pri:21, instance:Automation_Test.AutomationPage@3fc2959f]" started-at="2026-06-08T17:11:42 IST" name="DragnDrop" finished-at="2026-06-08T17:11:44 IST" duration-ms="2329" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DragnDrop -->
+        <test-method signature="Slider()[pri:22, instance:Automation_Test.AutomationPage@3fc2959f]" started-at="2026-06-08T17:11:44 IST" name="Slider" finished-at="2026-06-08T17:11:47 IST" duration-ms="2438" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Slider -->
+        <test-method signature="Dropscroll()[pri:23, instance:Automation_Test.AutomationPage@3fc2959f]" started-at="2026-06-08T17:11:47 IST" name="Dropscroll" finished-at="2026-06-08T17:11:51 IST" duration-ms="4302" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Dropscroll -->
+        <test-method signature="Link()[pri:24, instance:Automation_Test.AutomationPage@3fc2959f]" started-at="2026-06-08T17:11:51 IST" name="Link" finished-at="2026-06-08T17:11:58 IST" duration-ms="6654" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Link -->
+        <test-method signature="Pages()[pri:25, instance:Automation_Test.AutomationPage@3fc2959f]" started-at="2026-06-08T17:11:58 IST" name="Pages" finished-at="2026-06-08T17:12:17 IST" duration-ms="19215" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Pages -->
+        <test-method signature="Tabsearch()[pri:26, instance:Automation_Test.AutomationPage@3fc2959f]" started-at="2026-06-08T17:12:17 IST" name="Tabsearch" finished-at="2026-06-08T17:12:19 IST" duration-ms="2290" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Tabsearch -->
+        <test-method signature="Error401()[pri:27, instance:Automation_Test.AutomationPage@3fc2959f]" started-at="2026-06-08T17:12:19 IST" name="Error401" finished-at="2026-06-08T17:12:26 IST" duration-ms="7098" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Error401 -->
+        <test-method signature="Form()[pri:28, instance:Automation_Test.AutomationPage@3fc2959f]" started-at="2026-06-08T17:12:26 IST" name="Form" finished-at="2026-06-08T17:12:40 IST" duration-ms="13222" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Form -->
+        <test-method is-config="true" signature="afterTest()[pri:0, instance:Automation_Test.AutomationPage@3fc2959f]" started-at="2026-06-08T17:12:40 IST" name="afterTest" finished-at="2026-06-08T17:12:40 IST" duration-ms="639" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+      </class> <!-- Automation_Test.AutomationPage -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
