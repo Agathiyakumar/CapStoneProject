@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Capstone Suite">
+    <test name="Automation Test">
+        <classes>
+            <class name="Automation_Test.AutomationPage"/>
+        </classes>
+    </test>
+</suite>
